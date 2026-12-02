@@ -1,0 +1,314 @@
+---
+title: "Trigonometric Techniques"
+
+format:
+  revealjs:
+    theme: solarized
+    slide-number: true
+    include-after-body:
+      text: |
+        <script>
+        (function useMathJaxSVG() {
+          if (window.MathJax && MathJax.Hub) {
+            MathJax.Hub.Queue(
+              ["setRenderer", MathJax.Hub, "SVG"],
+              ["Rerender", MathJax.Hub]
+            );
+          } else {
+            window.setTimeout(useMathJaxSVG, 50);
+          }
+        })();
+        </script>
+---
+
+
+
+
+## Trigonometric Techniques
+
+Class Session Goals:
+
+- Use trigonometric identities to simplify integrals.
+- Evaluate trigonometric integrals involving powers of sine, cosine, secant, and tangent.
+- Use trigonometric substitution for integrals involving square roots of quadratic expressions.
+
+---
+
+## Useful Trigonometric Identities
+
+$\sin^2 x+\cos^2 x=1$
+
+$\sec^2 x=1+\tan^2 x$
+
+$\cos(2x)=\cos^2 x-\sin^2 x$
+
+$\sin(2x)=2\sin x\cos x$
+
+--- 
+
+# More Useful Trigonometric Identities
+
+$\sin^2 x=\frac{1-\cos(2x)}{2}$
+
+$\cos^2 x=\frac{1+\cos(2x)}{2}$
+
+$\frac{1}{\sin x}=\csc x$
+
+$\frac{1}{\cos x}=\sec x$
+
+$\tan x=\frac{\sin x}{\cos x}$
+
+---
+
+## Antiderivatives for Trigonometric Functions
+
+$\int \sin x\,dx=-\cos x+C$
+
+$\int \cos x\,dx=\sin x+C$
+
+$\int \sec^2 x\,dx=\tan x+C$
+
+$\int \sec x\tan x\,dx=\sec x+C$
+
+$\int \tan x\,dx=\ln|\sec x|+C$
+
+$\int \sec x\,dx=\ln|\sec x+\tan x|+C$
+
+---
+
+## What is a Trigonometric Integral?
+
+Trigonometric integrals are integrals involving products and powers of trigonometric functions.  For example
+$\int \cos^j x\sin^k x\,dx$.
+
+A key idea is rewriting expressions as sums and differences of integrals of the form
+
+$\int \sin^j x\cos x\,dx$ or $\int \cos^j x\sin x\,dx$
+
+and then using $u$-substitution.
+
+---
+
+## Example 1
+
+Evaluate $\int \cos^3 x\sin x\,dx$.
+
+. . . 
+
+
+
+$=-\frac{1}{4}\cos^4 x+C$
+
+---
+
+
+
+## Trig Integrals with odd powers
+
+To integrate $\int \cos^j x\sin^k x\,dx$:
+
+If $k$ is odd, rewrite $\sin^k x=\sin^{k-1}x\sin x$ and use $\sin^2 x=1-\cos^2 x$.
+
+If $j$ is odd, rewrite $\cos^j x=\cos^{j-1}x\cos x$ and use $\cos^2 x=1-\sin^2 x$.
+
+---
+
+
+## Example 2
+
+Evaluate $\int \cos^2 x\sin^3 x\,dx$.
+
+. . . 
+
+
+$=\frac{1}{5}\cos^5 x-\frac{1}{3}\cos^3 x+C$
+
+---
+
+
+
+## Power reducing identities
+
+When powers of sine and cosine are both even, use
+
+$\sin^2 x=\frac{1}{2}-\frac{1}{2}\cos(2x)$
+
+and
+
+$\cos^2 x=\frac{1}{2}+\frac{1}{2}\cos(2x)$.
+
+These are called power-reducing identities.
+
+---
+
+## Example with even powers
+
+Evaluate $\int \sin^4 x\,dx$ by using $\sin^2 x=\frac{1}{2}-\frac{1}{2}\cos(2x)$.
+
+. . . 
+
+
+$=\frac{3}{8}x-\frac{1}{4}\sin(2x)+\frac{1}{32}\sin(4x)+C$
+
+---
+
+## Strategy for Trig Integrals
+
+For $\int \cos^j x\sin^k x\,dx$:
+
+1. If $k$ is odd, save one $\sin x$ and convert remaining powers to cosine.
+2. If $j$ is odd, save one $\cos x$ and convert remaining powers to sine.
+3. If both $j$ and $k$ are even, use power-reducing identities.
+
+---
+
+## Integrals with Secant and Tangent
+
+Useful identities:
+$\sec^2 x=1+\tan^2 x$
+
+$\tan^2 x=\sec^2 x-1$
+
+For $\int \tan^k x\sec^j x\,dx$:
+
+- If $j$ is even and $j\ge 2$, save $\sec^2 x\,dx$ and use $u=\tan x$.
+- If $k$ is odd and $j\ge 1$, save $\sec x\tan x\,dx$ and use $u=\sec x$.
+
+---
+
+## Sec and Tangent Example
+
+Evaluate $\int \sec^5 x\tan x\,dx$.
+
+. . . 
+
+$\int \sec^5 x\tan x\,dx
+=\int \sec^4 x(\sec x\tan x)\,dx$
+
+Let $u=\sec x$, so $du=\sec x\tan x\,dx$.
+
+$\int u^4\,du=\frac{1}{5}u^5+C$
+
+Therefore,
+
+$\int \sec^5 x\tan x\,dx=\frac{1}{5}\sec^5 x+C$
+
+---
+
+## Trigonometric Substitutions
+
+Trigonometric substitution rewrites algebraic expressions as trigonometric integrals.
+
+Use:
+
+$\sqrt{a^2-x^2}: \quad x=a\sin\theta$
+
+$\sqrt{a^2+x^2}: \quad x=a\tan\theta$
+
+$\sqrt{x^2-a^2}: \quad x=a\sec\theta$
+
+---
+
+## Integrals with $\sqrt{a^2-x^2}$
+
+Make the substitution $x=a\sin\theta$ and $dx=a\cos\theta\,d\theta$.
+
+This gives
+
+$\sqrt{a^2-x^2}=a\cos\theta$
+
+for $-\frac{\pi}{2}\le\theta\le\frac{\pi}{2}$.
+
+---
+
+## Strategy for $\sqrt{a^2-x^2}$
+
+1. Check whether the integral can be evaluated easily in another way.
+2. Substitute $x=a\sin\theta$ and $dx=a\cos\theta\,d\theta$.
+3. Simplify the expression.
+4. Evaluate the trigonometric integral.
+5. Use a reference triangle to rewrite the result in terms of $x$
+
+---
+
+## Example 1
+
+Evaluate $\int \sqrt{9-x^2}\,dx$ using $x=3\sin\theta$ and $dx=3\cos\theta\,d\theta$.
+
+. . . 
+
+$\int \sqrt{9-x^2}\,dx=\int 9\cos^2\theta\,d\theta$
+
+$=\int 9\left(\frac{1}{2}+\frac{1}{2}\cos(2\theta)\right)d\theta$
+
+$=\frac{9}{2}\theta+\frac{9}{4}\sin(2\theta)+C$
+
+$=\frac{9}{2}\sin^{-1}\left(\frac{x}{3}\right)+\frac{x\sqrt{9-x^2}}{2}+C$
+
+---
+
+
+
+
+## Expression Involving $\sqrt{a^2+x^2}$
+
+For integrals containing $\sqrt{a^2+x^2}$, use
+
+$x=a\tan\theta$
+
+and
+
+$dx=a\sec^2\theta\,d\theta$.
+
+Then
+
+$\sqrt{a^2+x^2}=a\sec\theta$.
+
+---
+
+## Strategy for $\sqrt{a^2+x^2}$
+
+1. Check whether the integral can be evaluated easily by another method.
+2. Substitute $x=a\tan\theta$ and $dx=a\sec^2\theta\,d\theta$.
+3. Simplify the expression.
+4. Evaluate the trigonometric integral.
+5. Use a reference triangle to rewrite the result in terms of $x$.
+
+---
+
+
+## Example 2
+
+Evaluate $\int \frac{dx}{\sqrt{1+x^2}}$ using $x=\tan\theta$ and $dx=\sec^2\theta\,d\theta$.
+
+
+. . . 
+
+$\int \frac{dx}{\sqrt{1+x^2}}=\int \sec\theta\,d\theta$
+
+$=\ln|\sec\theta+\tan\theta|+C$
+
+$=\ln|\sqrt{1+x^2}+x|+C$
+
+---
+
+
+## Example 3
+
+Find the length of the curve $y=x^2$ over $[0,\frac{1}{2}]$.
+
+. . . 
+
+Since $\frac{dy}{dx}=2x$,
+
+$L=\int_0^{1/2}\sqrt{1+(2x)^2}\,dx$
+
+$=\int_0^{1/2}\sqrt{1+4x^2}\,dx$
+
+Use $x=\frac{1}{2}\tan\theta$.
+
+$L=\frac{1}{2}\int_0^{\pi/4}\sec^3\theta\,d\theta$
+
+$=\frac{1}{4}\left(\sqrt{2}+\ln(\sqrt{2}+1)\right)$
+
+---

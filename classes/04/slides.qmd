@@ -1,0 +1,256 @@
+---
+title: "Area"
+
+format:
+  revealjs:
+    theme: solarized
+    slide-number: true
+    include-after-body:
+      text: |
+        <script>
+        (function useMathJaxSVG() {
+          if (window.MathJax && MathJax.Hub) {
+            MathJax.Hub.Queue(
+              ["setRenderer", MathJax.Hub, "SVG"],
+              ["Rerender", MathJax.Hub]
+            );
+          } else {
+            window.setTimeout(useMathJaxSVG, 50);
+          }
+        })();
+        </script>
+---
+
+
+## Area
+
+Class Session Goals:
+
+- Find the area of a region between two curves.
+- Find the volume of a solid using slicing.
+
+
+---
+
+
+## Core Idea of Chapter 2
+
+**Integration gives us a way to add up infinitely small slices**
+
+Defintion of the Definite Integral:
+$$
+\boxed{
+\int_a^b f(x)\,dx
+=
+\lim_{n\to\infty}\sum_{i=1}^{n} f(x_i^*)\,\Delta x
+}
+$$
+
+
+## Two ways to think about the area between Curves
+
+ Assume that $f(x) \geq g(x)$ on $[a,b]$.
+$$
+\text{Area}=\int_a^b \text{top}\,dx-\int_a^b \text{bottom}\,dx
+$$
+
+
+or 
+
+$$
+\text{Area}=\lim_{n\to\infty}\sum_{i=1}^{n} [f(x_i^*)-g(x_i^*)]\,\Delta x
+$$
+
+
+---
+
+## Theorem 2.1 Area Between Curves
+
+Let $f(x)$ and $g(x)$ be continuous functions such that
+
+$$
+f(x)\geq g(x)
+$$
+
+over an interval $[a,b]$.
+
+If $R$ is the region bounded above by $f(x)$, below by $g(x)$, and on the left and right by $x=a$ and $x=b$, then
+
+$$
+\boxed{
+A=\int_a^b [f(x)-g(x)]\,dx
+}
+$$
+
+
+---
+
+
+## Example of Area Between Curves
+
+Find the area of each region.
+
+The region bounded by
+
+   $$
+   f(x)=x+4
+   $$
+
+   and
+
+   $$
+   g(x)=3-\frac{x}{2}
+   $$
+
+   over $[1,4]$.
+
+[Function Plot](https://www.geogebra.org/graphing/qbq26vya){target="_blank"}
+
+---
+
+## Another Example of Area Between Curves
+The region bounded by
+
+   $$
+   y=x
+   \qquad\text{and}\qquad
+   y=x^2
+   $$
+
+[Function Plot](https://www.geogebra.org/graphing/vujutvsb){target="_blank"}
+
+---
+
+
+## A third Example of Area Between Curves
+The region bounded by
+
+   $$
+   y=x
+   \qquad\text{and}\qquad
+   y=x^3
+   $$
+
+[Function Plot](https://www.geogebra.org/graphing/naeqhemf){target="_blank"}
+
+---
+
+
+## Theorem 2.2 Area Between Curves that Cross
+
+If the graphs cross, the identity of the **top function** and **bottom function** may change.
+
+The area between two continuous functions over $[a,b]$ is
+
+$$
+A=\int_a^b |f(x)-g(x)|\,dx.
+$$
+
+Note: This is different from the value of the definite integral $\int_a^b [f(x)-g(x)]\,dx$.
+
+## Managing the Crossings
+
+In practice:
+
+1. Find the points where $f(x)=g(x)$.
+
+2. Use the intersection points to divide the interval.
+
+3. On each interval, identify the top and bottom functions.
+
+4. Add the areas of the subregions.
+
+
+---
+
+
+## Changing which slices you use
+
+Sometimes a region is easier to describe using **horizontal slices**.
+
+Instead of writing $y=f(x)$ write the boundaries as functions of $y$:
+
+$x=u(y) \qquad\text{and}\qquad x=v(y)$.
+
+For a horizontal slice, $\text{width} = \text{right}-\text{left}$.
+
+Therefore, $\text{Area} = \int[\text{right}-\text{left}]\,dy$.
+
+
+The limits of integration are now **$y$-values**.
+
+---
+
+
+## Definite Integral with respect to y
+
+
+$$
+\boxed{
+\int_a^b f(y)\,dy
+=
+\lim_{n\to\infty}\sum_{i=1}^{n} f(y_i^*)\,\Delta y
+}
+$$
+
+
+---
+
+
+
+## Example of Area Between Curves with respect to y
+
+Suppose $f(x)= \sqrt[3]{x}$.  Find the area of the region bounded by $f(x)$, the line $x=0$ and the line $y=3$.
+
+[Function Plot](https://www.geogebra.org/graphing/nzjykyvj){target="_blank"}
+
+## Theorem 2.3 Area between Curves with respect to y
+
+Let $u(y)$ and $v(y)$ be continuous functions such that
+
+$$
+u(y)\geq v(y)
+$$
+
+for all $y\in[c,d]$.
+
+If $R$ is bounded on the right by $u(y)$, on the left by $v(y)$, and above and below by $y=d$ and $y=c$, then
+
+$$
+\boxed{
+A=\int_c^d [u(y)-v(y)]\,dy
+}
+$$
+
+
+---
+
+## Horizontal slices example
+
+Find the area of the region bounded by
+
+$$
+f(x)=\sqrt{x}
+$$
+
+and
+
+$$
+g(x)=\frac{3}{2}-\frac{x}{2}
+$$
+
+and $y=0$.
+
+
+[Function Plot](https://www.geogebra.org/graphing/weftwhyw){target="_blank"}
+
+---
+
+
+## Slices of with Area $A(x)$
+
+**Integration, we can add up infinitely many slices of area to find the volume of a solid.**
+
+$$\lim_{n\to\infty}\sum_{i=1}^{n} A(x_i^*)\,\Delta x$$
+
+
