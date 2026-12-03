@@ -2,7 +2,7 @@ project:
   type: default
   output-dir: _build
   render:
-    - syllabus.qmd
+    - syllabusS27.qmd
 
 format:
   html:

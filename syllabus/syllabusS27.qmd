@@ -1,5 +1,5 @@
 ---
-title: "Math 151 Syllabus"
+title: "Math 345 Syllabus"
 format:
   html:
     toc: true
@@ -7,30 +7,31 @@ format:
   pdf: default
 ---
 
-# Math 151: Calculus II
+# Math 345: Digital Image Processing
 
-## Math 151 Specific Information
+## Math 345 Specific Information
  
 **Professor:** Geoffrey Buhl  
 **Email:** geoffrey.buhl@csuci.edu  
 **Phone:** 805-437-3122  
 **Office:** 2324 Marin Hall  
-**Office hours:** MW 9:00–10:00am or by appointment  
-**Course meetings:** Tuesday and Thursday, 10:00–11:50am  
-**Course textbook:** [OpexStax Calculus Volume 2](https://openstax.org/details/books/calculus-volume-2)  
+**Office hours:** MW 11:00am–12:00am or by appointment  
+**Course meetings:** Tuesdays, 10:00–11:50am  
+**Course textbook:** 
 **Course website:** CI Learn  
 
 
 
 ### Why I like this course
 
-Calculus II is a course where we deepen our understanding of integration, infinite series, and the powerful ideas that connect them. You will be challenged to think carefully, reason precisely, and build on the foundations you’ve already developed in Calculus I. I encourage you to stay curious, ask questions, and engage fully as we explore the elegance and utility of calculus together.
+We all carry computers, cameras, and screens in our pockets. Visual culture is everywhere, and it is changing how we communicate, learn, and understand the world.  This course explores how mathematics, computational systems, algorithms, and AI help us understand, transform, and analyze digital images.  
+
 
 ### Course Description
 
-Prerequisite: MATH 150
+Prerequisite: Successful completion of Golden Four GE Areas (1A, 1B, 1C, 2)
 
-Topics include: differentiation, integration, sequences, infinite series, and power series.
+An introduction to the basic concepts and techniques for digital image restoration and enhancement, analysis, coding, and compression. The emphasis is on processes which analyze primarily two-dimensional discrete images represented at the pixel level, including filtering, noise reduction, and segmentation. Fourier analysis techniques will be explored. Programming exercises will be used to implement the various processes, and their performance on synthetic and real images will be studied.
 
 ### How to contact me
 
@@ -38,23 +39,33 @@ The best way to get in touch with me is in-person or by email.  In general, if y
 
 ### Student Learning Outcomes
 
-- Design mathematical models and work with functions
-- Compute integrals, areas, volumes, surface areas
-- Analyze various representations of functions and use them to solve problems
-- Apply modern software to solve problems
-- Apply integral optimization techniques
-- Apply sequences, series and power series to solve problems
-- Explain, using proper terminology, ideas of calculus and solve computational problems using good technique.
-- Express ideas of Calculus in oral and written form.
+- Apply mathematical foundations and image processing algorithms to solve real-world problems in different fields. (GE 2.1)
+- Analyze image content using statistical methods, and show findings using graphs, tables, or other visual tools. (GE 2.2)
+- Implement image coding and compression techniques using mathematical methods to reduce storage space and transmission bandwidth.
+- Evaluate the results of image processing algorithms using graphs, tables, or other visual tools, and interpret their importance.
+- Integrate concepts from mathematics, physics, and computer science to analyze, process, and interpret digital images, applying computational and mathematical models to solve real-world problems. (GE 7.3)
 
 ### Course Workload
 
-This is a 3 credit hour course, which means that students should be prepared to spend 9 hours a week on work related to this class outside of class.  Spending time throughout the week working on homework is critical for a successful learning experience.
+This is a 3 credit hour course, which means that students should be prepared to spend 6-9 hours a week on work related to this class outside of class.  Spending time throughout the week working on homework is critical for a successful learning experience.
 
 ### Student Evaluation Structure
 
-In this course, Prof. Buhl uses specification grading, which has also been known as mastery grading. Assignments and assessments are graded based on whether or not they provide Prof. Buhl evidence that you, the student, have learned the material. The more course material you demonstate that you have learned, the higher your grade in
-the course.m. Please see the Course Grading document on CI Learn for complete details on how your grade is determined.
+There are a variety of weekly assignmets: Online Matlab Learning, Text Interactions, and Photo Collection.  There is also a final project with presentation.
+
+| **Type** | **Points** | 
+|:----:|:----:|
+| Online Matlab Learning | 240 | 
+| Text Interactions | 140 | 
+| Photo Collection | 100 |
+| In-class Worksheets | 300 |
+| Final Project | 220 |
+| **Total** | 1000 |
+
+
+**Grades**
+0-500=F, 500-599=D, 600-699=C, 700-849=B, 850-1000=A
+
 
 ### Educational Opportunities
 
@@ -70,39 +81,24 @@ Working in groups on the homework assignment is strongly encouraged.  However ea
 
 ### Class Schedule
 
-| Week | Date | Chapter | Notes |
-|:----:|:----:|:-------:|-------|
-| 1 | Jan 25 | 1.1, 1.2, 1.3 |   |
-| 1 | Jan 27 | 1.3, 1.5|  |
-| 2 | Feb 1 | 1.5, 1.6, 1.7 |  |
-| 2 | Feb 3 | 2.1, 2.2 |  |
-| 3 | Feb 8 | 2.2 | |
-| 3 | Feb 10 | 2.3 |   |
-| 4 | Feb 15 |  | Target Learning Assessment **A1**, **A2** |
-| 4 | Feb 17 | 2.4 |   |
-| 5 | Feb 22 | 2.5, 2.6 |  |
-| 5 | Feb 24 | 2.7, 2.8  |   |
-| 6 | Mar 1 | 2.5 | Target Learning Assessment **A3**, **A4**\*, **A5**\* |
-| 6 | Mar 3 |  3.1, 3.4 |   |
-| 7 | Mar 8 | 3.2, 3.3 |  |
-| 7 | Mar 10 |  |  3.7 |
-| 8 | Mar 22 |  | Target Learning Assessment **I1**, **I2**, **I4**\* |
-| 8 | Mar 24 | 3.6 |   |
-| 9 | Mar 29 | 3.6 |  |
-| 9 | Mar 31 |  5.1 |   | **Farmworkers Day** - Campus Closed
-| 10 | Apr 5 |  | Target Learning Assessment **I3**, **N1**, **N2** |
-| 10 | Apr 7 | 5.2 |   | 
-| 11 | Apr 12 | 5.3, 5.4 |  |
-| 11 | Apr 14 | 5.5, 5.6 |  |
-| 12 | Apr 19 |   | Target Learning Assessment **S1**, **S2**, **S3** |
-| 12 | Apr 21 | 6.1 |   |
-| 13 | Apr 26 | 6.2 | |
-| 13 | Apr 28 | 6.3 |   |
-| 14 | May 3 |  |  Target Learning Assessment **P1**, **P2**\*, **student choice** |
-| 14 | May 5 |  | **Thanksgiving** - Campus Closed  |
-| 15 | May 10 | 6.4 |  |
-| 15 | May 12 |  |  Target Learning Assessment Lab |
-|  | Dec 10 |  | **Final Exam** 8:00AM - 10:00AM |
+| Week | Date | | Notes |
+|:----:|:----:|-------|
+| 1 | Jan 26 |Course introduction; images as numerical information  |
+| 2 | Feb 2 | Pixels, coordinates, arrays, and image representation |
+| 3 | Feb 9 | 	Grayscale and RGB images; numerical representations |
+| 4 | Feb 16 |  	Functions, intensity transformations, and histograms |
+| 5 | Feb 23 | Images as matrices; indexing and arithmetic  |
+| 6 | Mar 2 | 	Weighted averages and neighborhood operations |
+| 7 | Mar 9 | Noise, smoothing, and sharpening|
+| 8 | Mar 23 |  Edges, gradients, and mathematical patterns |
+| 9 | Mar 30 |	Color as numerical data; color spaces |
+| 10 | Apr 6 |   Thresholding, logical operations, and segmentation |
+| 11 | Apr 13 | 		Mathematical morphology and object measurement|
+| 12 | Apr 20 |  Project design and applied mathematical investigation |
+| 13 | Apr 27 | Advanced applications and evaluating algorithms |
+| 14 | May 4 |   Validation, reproducibility, and AI-assisted analysis |
+| 15 | May 11 |	**Project Presentations**  |
+|  | May 18 |  | **Project Presentations** 8:00AM - 10:00AM |
 
 ## CSU Channel Islands Information
 

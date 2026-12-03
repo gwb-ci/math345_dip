@@ -1,44 +1,19 @@
+
 project:
   type: website
   output-dir: docs
   render:
-    - "**/*.qmd"
-    - "!syllabus/**"
+    - index.qmd
+
 
 website:
-  title: "Math 151 - Calculus II"
-  sidebar:
-    contents:
-      - text: "Home"
-        file: index.qmd
-      - text: "Course Grading"
-        file: grading/course-grading.qmd
-      - text: "Learning Targets"
-        file: grading/course-learning-targets.qmd
-      - section: "Class Material"
-        contents:
-
-          - file: classes/01/slides.qmd
-          - file: classes/02/slides.qmd
-          - file: classes/03/slides.qmd
-          - file: classes/04/slides.qmd
-          - file: classes/05/slides.qmd
-          - file: classes/06/slides.qmd
-          - file: classes/07/slides.qmd
-          - file: classes/08/slides.qmd
-          - file: classes/09/slides.qmd
-          - file: classes/10/slides.qmd
-          - file: classes/11/slides.qmd
-          - file: classes/12/slides.qmd
-          - file: classes/13/slides.qmd
-          - file: classes/14/catchup_slides.qmd
-          - file: classes/14/slides.qmd
-          - file: classes/16/slides.qmd
-          - file: classes/18/slides.qmd
-          - file: classes/19/slides.qmd
-          - file: classes/20/slides.qmd
-          - file: classes/21/slides.qmd
-          - file: classes/22/slides.qmd
+  title: "MATH 345 - Digital Image Processing"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Grading Menu
+        href: grading/course-menu.qmd
 
 format:
   html:
@@ -46,7 +21,3 @@ format:
     toc: true
     number-sections: false
     html-math-method: mathjax
-
-  pdf:
-    toc: true
-    number-sections: false

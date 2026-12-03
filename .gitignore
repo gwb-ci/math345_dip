@@ -1,3 +1,22 @@
 
+# macOS
+.DS_Store
+._*
+
+# Quarto temporary files
+.quarto/
+**/.quarto/
+
+# Intermediate syllabus output
+syllabus/_build/
+
+# Editor files
+.vscode/
+.Rproj.user/
+
+# Sensitive local files
+.env
+*.key
+
 /.quarto/
 **/*.quarto_ipynb

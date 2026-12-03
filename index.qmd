@@ -1,0 +1,29 @@
+
+---
+title: "Welcome to MATH 345"
+---
+
+# Digital Image Processing
+
+## Mathematics through Images, MATLAB, and AI
+
+Welcome to MATH 345!
+
+In this course, we will explore how mathematics
+helps us understand, transform, and analyze
+digital images.
+
+We will use:
+
+- MATLAB Online for image processing experiments
+- Generative AI for programming assistance
+- MathWorks self-paced training
+- Photographs collected on campus
+
+## Getting Started
+
+Our first MathWorks assignment is MATLAB Onramp,
+due at the end of Week 2.
+
+Visit Canvas for assignments, deadlines, grades,
+and submission instructions.
