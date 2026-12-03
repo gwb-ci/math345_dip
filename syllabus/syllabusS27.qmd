@@ -148,4 +148,8 @@ There is a distinction between collaboration and copying.  Collaboration is enco
 
 **Academic Honesty and Generative AI:** You are encouraged to use AI tools such as ChatGPT to explore mathematical ideas, learn MATLAB, write and debug code, and develop your projects. However, you are responsible for understanding, testing, and explaining your work. Your submissions must reflect your genuine participation, reasoning, and experimentation. Using AI is encouraged; submitting fabricated results or claiming work you have not done is not acceptable. I may ask you to explain or demonstrate your work in office hours or by appointment.
 
-### Disclaimer on syllabu
+### Disclaimer on syllabus changes
+
+Information on this syllabus is subject to change. I will make such changes known in class and on CI Learn.
+
+
