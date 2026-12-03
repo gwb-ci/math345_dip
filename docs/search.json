@@ -19,5 +19,110 @@
     "title": "Welcome to MATH 345",
     "section": "",
     "text": "Our first MathWorks assignment is MATLAB Onramp, due at the end of Week 2.\nVisit Canvas for assignments, deadlines, grades, and submission instructions."
+  },
+  {
+    "objectID": "classes/01/slides.html#mathematics-through-images-matlab-and-ai",
+    "href": "classes/01/slides.html#mathematics-through-images-matlab-and-ai",
+    "title": "Welcome to MATH 345",
+    "section": "Mathematics through images, MATLAB, and AI",
+    "text": "Mathematics through images, MATLAB, and AI\nToday’s goals\n\nMeet some classmates and learn how this course works.\nExplore the syllabus and grading structure.\nSign in to MATLAB Online and run a first image experiment.\nAsk AI a useful question—and check its answer.\n\n\nAllow about 110 minutes: welcome 10, syllabus 20, discussion 10, setup 20, MATLAB 30, AI play 15, exit 5. This is a suggested pacing, not a syllabus requirement."
+  },
+  {
+    "objectID": "classes/01/slides.html#first-question-what-is-an-image",
+    "href": "classes/01/slides.html#first-question-what-is-an-image",
+    "title": "Welcome to MATH 345",
+    "section": "First question: what is an image?",
+    "text": "First question: what is an image?\nThink of a picture you’ve taken on your phone.\n\nWhat does a computer actually store?\nWhat kinds of changes can mathematics make to that picture?\nHow would you check whether a change helped?\n\n\nNo programming background is assumed."
+  },
+  {
+    "objectID": "classes/01/slides.html#introductions-find-two-classmates",
+    "href": "classes/01/slides.html#introductions-find-two-classmates",
+    "title": "Welcome to MATH 345",
+    "section": "Introductions: find two classmates",
+    "text": "Introductions: find two classmates\nIn groups of three, share:\n\nYour name and academic interests.\nA photo or visual phenomenon you find interesting.\nOne thing you hope a computer could do with an image.\n\nChoose one idea to share with the class."
+  },
+  {
+    "objectID": "classes/01/slides.html#what-youll-investigate-this-semester",
+    "href": "classes/01/slides.html#what-youll-investigate-this-semester",
+    "title": "Welcome to MATH 345",
+    "section": "What you’ll investigate this semester",
+    "text": "What you’ll investigate this semester\n\n\n\nPixels as numbers\nImages as matrices\nHistograms and contrast\nBlur, noise, and sharpening\n\n\n\nEdges and patterns\nColor spaces\nSegmentation and measurement\nProjects, credentials, and AI"
+  },
+  {
+    "objectID": "classes/01/slides.html#the-syllabus-is-a-working-map",
+    "href": "classes/01/slides.html#the-syllabus-is-a-working-map",
+    "title": "Welcome to MATH 345",
+    "section": "The syllabus is a working map",
+    "text": "The syllabus is a working map\nRead the syllabus in Canvas, not just these slides.\nFind:\n\nWhen and where we meet, and how to reach the professor.\nHow your work is evaluated.\nCollaboration and academic honesty expectations.\nWhat to do if you get stuck or miss class.\n\nCourse home · Canvas has official assignment information."
+  },
+  {
+    "objectID": "classes/01/slides.html#small-group-syllabus-investigation",
+    "href": "classes/01/slides.html#small-group-syllabus-investigation",
+    "title": "Welcome to MATH 345",
+    "section": "Small-group syllabus investigation",
+    "text": "Small-group syllabus investigation\n12 minutes, groups of 3–4\n\nFind two syllabus policies or resources that will help you succeed.\nCheck the grading categories and compute their percentages.\nIdentify three genuine questions your group has.\nChoose one question to ask in our class discussion.\n\nLook it up together; don’t guess."
+  },
+  {
+    "objectID": "classes/01/slides.html#where-do-the-1000-points-come-from",
+    "href": "classes/01/slides.html#where-do-the-1000-points-come-from",
+    "title": "Welcome to MATH 345",
+    "section": "Where do the 1,000 points come from?",
+    "text": "Where do the 1,000 points come from?\n\n\n\nCategory\nPoints\nPercent\n\n\n\n\nOnline MATLAB Learning\n240\n24%\n\n\nText Interactions\n140\n14%\n\n\nPhoto Collection\n100\n10%\n\n\nIn-class Worksheets\n300\n30%\n\n\nFinal Project\n220\n22%\n\n\nTotal\n1,000\n100%\n\n\n\nQuestion: Which category has the greatest impact on your course grade?\n\nThese values are taken from syllabusS27.qmd. Verify the syllabus and Canvas assignment weights agree before publishing. Do not tell students every single worksheet is worth the same number of points."
+  },
+  {
+    "objectID": "classes/01/slides.html#what-kind-of-class-is-this",
+    "href": "classes/01/slides.html#what-kind-of-class-is-this",
+    "title": "Welcome to MATH 345",
+    "section": "What kind of class is this?",
+    "text": "What kind of class is this?\n\nBefore class: engaging readings, AI-guided conversations, MathWorks lessons.\nIn class: discuss, predict, experiment, revise explanations.\nThroughout: take photographs, compare algorithms, explain mathematics.\nAt the end: communicate a project or approved learning pathway.\n\nYour reasoning matters more than polished-looking code."
+  },
+  {
+    "objectID": "classes/01/slides.html#ai-useful-partner-not-an-answer-key",
+    "href": "classes/01/slides.html#ai-useful-partner-not-an-answer-key",
+    "title": "Welcome to MATH 345",
+    "section": "AI: useful partner, not an answer key",
+    "text": "AI: useful partner, not an answer key\nYou may use AI to:\n\nExplain unfamiliar MATLAB commands.\nSuggest something interesting to try.\nHelp diagnose an error and propose tests.\n\nYou are responsible for:\n\nRunning and testing code.\nExplaining what the numbers mean.\nReporting how you used AI.\n\nBefore class begins using AI, we’ll clarify the current policy in Canvas.\n\nIMPORTANT: The uploaded syllabus includes older wording about suspected AI-generated work receiving zero; that conflicts with the newer AI-guided course design. Revise policy deliberately in Canvas and syllabus before publishing slides. This slide does not claim a superseding policy."
+  },
+  {
+    "objectID": "classes/01/slides.html#matlab-online-sign-in",
+    "href": "classes/01/slides.html#matlab-online-sign-in",
+    "title": "Welcome to MATH 345",
+    "section": "MATLAB Online: sign in",
+    "text": "MATLAB Online: sign in\n\nVisit matlab.mathworks.com.\nSign in or create your MathWorks account using the university-access instructions.\nConfirm you can reach the MATLAB Online desktop.\nFind the Files panel, Command Window, and Editor / Live Editor.\n\nIf university access is not linked automatically, ask for help rather than buying a license."
+  },
+  {
+    "objectID": "classes/01/slides.html#open-our-first-activity",
+    "href": "classes/01/slides.html#open-our-first-activity",
+    "title": "Welcome to MATH 345",
+    "section": "Open our first activity",
+    "text": "Open our first activity\nOpen Week 1 in MATLAB Online\n\nAllow MATLAB Online to clone the GitHub repository.\nOpen classes/01/week01_getting_started.m.\nRun sections in order.\nEdit the numbers and try again.\n\nThe URL becomes live after these new files are committed to GitHub."
+  },
+  {
+    "objectID": "classes/01/slides.html#a-picture-can-begin-as-a-matrix",
+    "href": "classes/01/slides.html#a-picture-can-begin-as-a-matrix",
+    "title": "Welcome to MATH 345",
+    "section": "A picture can begin as a matrix",
+    "text": "A picture can begin as a matrix\nA grayscale image can be represented by a grid of numbers:\n\\[\nI=\\begin{bmatrix}\n  20 & 40 & 60\\\n  80 & 120 & 160\\\n  180 & 220 & 255\n\\end{bmatrix}\n\\]\nPredict: Which pixel is darkest? Which is brightest?\nIn our first MATLAB experiment, we’ll create and display this grid."
+  },
+  {
+    "objectID": "classes/01/slides.html#first-experiment-change-one-pixel",
+    "href": "classes/01/slides.html#first-experiment-change-one-pixel",
+    "title": "Welcome to MATH 345",
+    "section": "First experiment: change one pixel",
+    "text": "First experiment: change one pixel\n\nRun the starter code.\nChange the center value from 120 to 0.\nRun it again.\n\nPredict before running: what will appear different?\nExplain afterward: What changed numerically? What changed visually?"
+  },
+  {
+    "objectID": "classes/01/slides.html#ai-play-ask-test-explain",
+    "href": "classes/01/slides.html#ai-play-ask-test-explain",
+    "title": "Welcome to MATH 345",
+    "section": "AI play: ask, test, explain",
+    "text": "AI play: ask, test, explain\nIn an AI conversation, try:\n\nI’m new to MATLAB. My 3×3 image is a matrix of values from 0 to 255. Ask me one question at a time to help me predict what happens if I change a pixel. Then suggest one tiny MATLAB experiment; don’t write my reflection for me.\n\nThen test the suggestion in MATLAB Online.\nWhat did AI get right? What did you have to check?"
+  },
+  {
+    "objectID": "classes/01/slides.html#before-you-leave",
+    "href": "classes/01/slides.html#before-you-leave",
+    "title": "Welcome to MATH 345",
+    "section": "Before you leave",
+    "text": "Before you leave\nCan you show a partner that you can:\n\nSign in to MATLAB Online?\nOpen and run the Week 1 activity?\nExplain how one number changed your image?\nState a syllabus question or key expectation?\n\nNext steps: Check Canvas for the first Study Mode ticket and MATLAB Onramp assignment."
   }
 ]

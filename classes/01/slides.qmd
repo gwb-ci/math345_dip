@@ -169,10 +169,10 @@ If university access is not linked automatically, ask for help rather than buyin
 
 ## Open our first activity
 
-[**Open Week 1 in MATLAB Online**](https://matlab.mathworks.com/open/github/v1?repo=gwb-ci/math345_dip&file=classes/01/week01_getting_started.m)
+**MATLAB activity:** Your instructor will provide the MATLAB Drive link once the Live Script is ready.
 
 1. Allow MATLAB Online to clone the GitHub repository.
-2. Open `classes/01/week01_getting_started.m`.
+2. Open `matlab/01/activity.mlx` (provided through MATLAB Drive when published).
 3. Run sections in order.
 4. Edit the numbers and try again.
 

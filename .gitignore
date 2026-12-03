@@ -5,7 +5,7 @@
 
 # Quarto temporary files
 .quarto/
-**/.quarto/
+
 
 # Intermediate syllabus output
 syllabus/_build/
@@ -18,5 +18,5 @@ syllabus/_build/
 .env
 *.key
 
-/.quarto/
+
 **/*.quarto_ipynb

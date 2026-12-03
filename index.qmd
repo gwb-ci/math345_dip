@@ -11,11 +11,11 @@ We use mathematics to understand, transform, and investigate photographs. No pre
 ### Start here — Tuesday, January 26
 
 - [Week 1: Course introduction slides](classes/01/slides.qmd)
-- [Week 1: MATLAB Online onboarding activity](https://matlab.mathworks.com/open/github/v1?repo=gwb-ci/math345_dip&file=classes/01/week01_getting_started.m)
+- **Week 1 MATLAB activity:** MATLAB Drive link will be added after the activity is finalized and shared.
 - [MATLAB Online](https://matlab.mathworks.com/)
 - [ChatGPT Study Mode](https://chatgpt.com/studymode)
 
 **Canvas is the source of truth for course assignments, due dates, and grading.**
 The syllabus and course announcements are also in Canvas.
 
-The MATLAB activity is available as a plain-text MATLAB Live Code source (`.m`). Open it in MATLAB Online's Live Editor and save it as `.mlx` if desired.
+The Week 1 activity is currently an editable `.m` draft in `matlab/01/`. The final student-facing `.mlx` will be distributed through a shared MATLAB Drive folder.
