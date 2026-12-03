@@ -1,0 +1,36 @@
+---
+title: "MATH 345 — Week XX"
+subtitle: "Topic"
+format:
+  revealjs:
+    theme: solarized
+    slide-number: true
+    center: false
+---
+
+# A surprising image question
+
+*Begin with an image or a prediction.*
+
+---
+
+## What mathematical idea do we need?
+
+- One important numerical concept.
+- A small worked example.
+- A student question.
+
+---
+
+## Let's test it in MATLAB Online
+
+1. Predict.
+2. Run.
+3. Change one parameter.
+4. Explain.
+
+---
+
+## Wrap-up
+
+What did we learn? What should we investigate next?

@@ -1,29 +1,21 @@
-
 ---
-title: "Welcome to MATH 345"
+title: "MATH 345 — Digital Image Processing"
 ---
 
-# Digital Image Processing
+## Mathematics through images, MATLAB, and AI
 
-## Mathematics through Images, MATLAB, and AI
+Welcome to **Spring 2027 MATH 345**, an upper-division GE course at CSU Channel Islands.
 
-Welcome to MATH 345!
+We use mathematics to understand, transform, and investigate photographs. No previous MATLAB experience is assumed.
 
-In this course, we will explore how mathematics
-helps us understand, transform, and analyze
-digital images.
+### Start here — Tuesday, January 26
 
-We will use:
+- [Week 1: Course introduction slides](classes/01/slides.qmd)
+- [Week 1: MATLAB Online onboarding activity](https://matlab.mathworks.com/open/github/v1?repo=gwb-ci/math345_dip&file=classes/01/week01_getting_started.m)
+- [MATLAB Online](https://matlab.mathworks.com/)
+- [ChatGPT Study Mode](https://chatgpt.com/studymode)
 
-- MATLAB Online for image processing experiments
-- Generative AI for programming assistance
-- MathWorks self-paced training
-- Photographs collected on campus
+**Canvas is the source of truth for course assignments, due dates, and grading.**
+The syllabus and course announcements are also in Canvas.
 
-## Getting Started
-
-Our first MathWorks assignment is MATLAB Onramp,
-due at the end of Week 2.
-
-Visit Canvas for assignments, deadlines, grades,
-and submission instructions.
+The MATLAB activity is available as a plain-text MATLAB Live Code source (`.m`). Open it in MATLAB Online's Live Editor and save it as `.mlx` if desired.

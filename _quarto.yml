@@ -1,19 +1,18 @@
-
 project:
   type: website
   output-dir: docs
   render:
     - index.qmd
-
+    - classes/01/slides.qmd
 
 website:
-  title: "MATH 345 - Digital Image Processing"
+  title: "MATH 345 — Digital Image Processing"
   navbar:
     left:
       - text: Home
         href: index.qmd
-      - text: Grading Menu
-        href: grading/course-menu.qmd
+      - text: Week 1 Slides
+        href: classes/01/slides.qmd
 
 format:
   html:

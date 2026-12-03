@@ -1,221 +1,234 @@
 ---
-title: "Course Introduction"
+title: "Welcome to MATH 345"
+subtitle: "Digital Image Processing | Spring 2027"
+date: "Tuesday, January 26, 2027"
 format:
   revealjs:
     theme: solarized
     slide-number: true
+    transition: fade
+    center: false
+    smaller: false
+    controls: true
+    progress: true
+    footer: "MATH 345 • CSU Channel Islands"
 ---
 
-# Course Introduction
+# Welcome to MATH 345
 
+## Mathematics through images, MATLAB, and AI
 
+**Today's goals**
 
+1. Meet some classmates and learn how this course works.
+2. Explore the syllabus and grading structure.
+3. Sign in to MATLAB Online and run a first image experiment.
+4. Ask AI a useful question—and check its answer.
 
-## Welcome to Math 151 Calculus II
-
-Welcome to Math 151 Calculus II! I am Prof. Geoffrey Buhl, and I am you instructor for this semester. Buhl rhymes with fuel.
-
-Class Session Goals:
-
-- Meet Classmates and work in small groups.
-- Learn about this course and my expectations.
-- Review of Approximating Areas and Definition of the Definite Integral.
-
----
-
-## Syllabus Activity
-
-1. Take a few minutes to introduce yourselves and share what other
-   courses you are taking this semester.
-
-2. As a group, take 10–15 minutes to look over the syllabus and
-   formulate four questions your group would like to ask about the course.
-
-3. As a whole class, groups will ask questions and I will answer them.
+::: notes
+Allow about 110 minutes: welcome 10, syllabus 20, discussion 10, setup 20, MATLAB 30, AI play 15, exit 5. This is a suggested pacing, not a syllabus requirement.
+:::
 
 ---
 
+## First question: what is an image?
 
-## Grading StructureActivity
+Think of a picture you've taken on your phone.
 
-1. Take a few minutes to introduce yourselves and share what other
-   courses you are taking this semester.
+- What does a computer actually store?
+- What kinds of changes can mathematics make to that picture?
+- How would you check whether a change helped?
 
-2. As a group, take 10–15 minutes to look over the grading and
-   formulate four questions your group would like to ask about the course.
-
-3. As a whole class, groups will ask questions and I will answer them.
-
----
-
-## Advice for students
-
-
-- Start homework early, do it consistently, and redo missed or difficult
-problems since homework closely matches exam questions.
-- Attend every lecture, pay attention, take clear notes, and ask questions
-to fully understand concepts and proofs.
+::: .callout-tip
+No programming background is assumed.
+:::
 
 ---
 
+## Introductions: find two classmates
 
-## How I will teach this course
+In groups of three, share:
 
+- Your name and academic interests.
+- A photo or visual phenomenon you find interesting.
+- One thing you hope a computer could do with an image.
 
-I cannot cover everything in the text or in a given chapter or section.  I will focus on the most important concepts and proofs, and I will provide additional examples and exercises to help you understand the material.  I will also provide additional resources and references for further study.  Ask questions in class, during office hours, or via email.  Part of you preparation for the class is to read the text beforehand.
-
----
-
-## Idea: Approximating Areas under curves
-
-Use Rectanges or other shapes to approximate the area under a curve.  If we use more rectangles, we should get a better approximation.  What is there are between the graph of $f(x)=x^2$ and the $x$-axis from $x=1$ to $x=3$?  
+**Choose one idea to share with the class.**
 
 ---
 
-## Interactive Approximating Areas 
+## What you'll investigate this semester
 
-Here are a couple of websites that can help you visualize Riemann sums and the definite integral:
-
-Explore the [StatsLG Riemann Sum Visualizer](https://statslg.com/demo/riemann.html){target="_blank"}.
-
-Explore the [Riemann Sum Slider](https://www.calclearn.org/interactives/riemann-sum-slider){target="_blank"}.
-
----
-
-## Definition: Riemann Sum
-
-Let $f(x)$ be defined on a closed interval $[a,b]$, and let $P$ be a regular partition of $[a,b]$.
-
-Let $\Delta x$ be the width of each subinterval $[x_{i-1},x_i]$. For each $i$, let $x_i^*$ be any point in $[x_{i-1},x_i]$.
-
-A **Riemann sum** for $f(x)$ is defined as
-
-$$
-\boxed{
-\sum_{i=1}^{n} f(x_i^*)\,\Delta x
-}
-$$
-
+::: {.columns}
+::: {.column width="50%"}
+- Pixels as numbers
+- Images as matrices
+- Histograms and contrast
+- Blur, noise, and sharpening
+:::
+::: {.column width="50%"}
+- Edges and patterns
+- Color spaces
+- Segmentation and measurement
+- Projects, credentials, and AI
+:::
+:::
 
 ---
 
-## Definition: Area Under a Curve
+## The syllabus is a working map
 
-Let $f(x)$ be a continuous, nonnegative function on an interval $[a,b]$, and let
+**Read the syllabus in Canvas, not just these slides.**
 
-$$
-\sum_{i=1}^{n} f(x_i^*)\,\Delta x
-$$
+Find:
 
-be a Riemann sum for $f(x)$.
+- When and where we meet, and how to reach the professor.
+- How your work is evaluated.
+- Collaboration and academic honesty expectations.
+- What to do if you get stuck or miss class.
 
-Then the **area under the curve** $y=f(x)$ on $[a,b]$ is
-
-$$
-\boxed{
-A=\lim_{n\to\infty}\sum_{i=1}^{n} f(x_i^*)\,\Delta x
-}
-$$
+[Course home](https://gwb-ci.github.io/math345_dip/) · Canvas has official assignment information.
 
 ---
 
-## Definition: Definite Integral
+## Small-group syllabus investigation
 
-If $f(x)$ is defined on an interval $[a,b]$, the **definite integral** of $f$ from $a$ to $b$ is
+**12 minutes, groups of 3–4**
 
-$$
-\boxed{
-\int_a^b f(x)\,dx
-=
-\lim_{n\to\infty}\sum_{i=1}^{n} f(x_i^*)\,\Delta x
-}
-\tag{1.8}
-$$
+1. Find two syllabus policies or resources that will help you succeed.
+2. Check the grading categories and compute their percentages.
+3. Identify **three genuine questions** your group has.
+4. Choose one question to ask in our class discussion.
 
-provided the limit exists.
-
-If this limit exists, then $f(x)$ is said to be **integrable on $[a,b]$**, or simply an **integrable function**.
+*Look it up together; don't guess.*
 
 ---
 
-## Properties of the Definite Integral: Bounds
+## Where do the 1,000 points come from?
 
-If $f$ is integrable, then an interval with zero width has integral zero:
+| Category | Points | Percent |
+|---|---:|---:|
+| Online MATLAB Learning | 240 | 24% |
+| Text Interactions | 140 | 14% |
+| Photo Collection | 100 | 10% |
+| In-class Worksheets | 300 | 30% |
+| Final Project | 220 | 22% |
+| **Total** | **1,000** | **100%** |
 
-$$
-\boxed{
-\int_a^a f(x)\,dx=0
-}
-$$
+**Question:** Which category has the greatest impact on your course grade?
 
-Reversing the limits changes the sign:
-
-$$
-\boxed{
-\int_b^a f(x)\,dx
-=
--\int_a^b f(x)\,dx
-}
-$$
-
-
+::: notes
+These values are taken from syllabusS27.qmd. Verify the syllabus and Canvas assignment weights agree before publishing. Do not tell students every single worksheet is worth the same number of points.
+:::
 
 ---
 
-## Properties of the Definite Integral: Linearity
+## What kind of class is this?
 
-The integral of a sum or difference can be separated:
+- **Before class:** engaging readings, AI-guided conversations, MathWorks lessons.
+- **In class:** discuss, predict, experiment, revise explanations.
+- **Throughout:** take photographs, compare algorithms, explain mathematics.
+- **At the end:** communicate a project or approved learning pathway.
 
-$$
-\int_a^b[f(x)+g(x)]\,dx
-=
-\int_a^b f(x)\,dx+\int_a^b g(x)\,dx
-$$
-
-$$
-\int_a^b[f(x)-g(x)]\,dx
-=
-\int_a^b f(x)\,dx-\int_a^b g(x)\,dx
-$$
-
-A constant factor can be moved outside the integral:
-
-$$
-\int_a^b c f(x)\,dx
-=
-c\int_a^b f(x)\,dx
-$$
+**Your reasoning matters more than polished-looking code.**
 
 ---
 
-## Properties of the Definite Integral: Adjacent Intervals
+## AI: useful partner, not an answer key
 
-An integral can be split at any point $c$:
+You may use AI to:
+
+- Explain unfamiliar MATLAB commands.
+- Suggest something interesting to try.
+- Help diagnose an error and propose tests.
+
+You are responsible for:
+
+- Running and testing code.
+- Explaining what the numbers mean.
+- Reporting how you used AI.
+
+**Before class begins using AI, we'll clarify the current policy in Canvas.**
+
+::: notes
+IMPORTANT: The uploaded syllabus includes older wording about suspected AI-generated work receiving zero; that conflicts with the newer AI-guided course design. Revise policy deliberately in Canvas and syllabus before publishing slides. This slide does not claim a superseding policy.
+:::
+
+---
+
+## MATLAB Online: sign in
+
+1. Visit **[matlab.mathworks.com](https://matlab.mathworks.com/)**.
+2. Sign in or create your MathWorks account using the university-access instructions.
+3. Confirm you can reach the MATLAB Online desktop.
+4. Find the **Files** panel, **Command Window**, and **Editor / Live Editor**.
+
+If university access is not linked automatically, ask for help rather than buying a license.
+
+---
+
+## Open our first activity
+
+[**Open Week 1 in MATLAB Online**](https://matlab.mathworks.com/open/github/v1?repo=gwb-ci/math345_dip&file=classes/01/week01_getting_started.m)
+
+1. Allow MATLAB Online to clone the GitHub repository.
+2. Open `classes/01/week01_getting_started.m`.
+3. Run sections in order.
+4. Edit the numbers and try again.
+
+*The URL becomes live after these new files are committed to GitHub.*
+
+---
+
+## A picture can begin as a matrix
+
+A grayscale image can be represented by a grid of numbers:
 
 $$
-\boxed{
-\int_a^b f(x)\,dx
-=
-\int_a^c f(x)\,dx
-+
-\int_c^b f(x)\,dx
-}
+I=\begin{bmatrix}
+  20 & 40 & 60\
+  80 & 120 & 160\
+  180 & 220 & 255
+\end{bmatrix}
 $$
 
----
+**Predict:** Which pixel is darkest? Which is brightest?
 
-## Challenging Calculations
-
-Computing definite integrals using the limits of Riemann sums can be challenging.  Computers can make it easier, but those only are approximations, and computers have limitations.  We will learn a more efficient way to compute definite integrals in the next class by leveraging the Fundamental Theorem of Calculus.
+In our first MATLAB experiment, we'll **create** and **display** this grid.
 
 ---
 
-## Next Steps
+## First experiment: change one pixel
 
+- Run the starter code.
+- Change the center value from 120 to 0.
+- Run it again.
 
-- Look over the "Welcome! Students - Start Here!" Module in CI Learn.
-- Look at and work on the W1 (Week 1) Learner Survey Info Quiz on CI
-Learn.
-- Look at and work on W1 Introduce yourself Assignment in CI Learn.
+**Predict before running:** what will appear different?
+
+**Explain afterward:** What changed numerically? What changed visually?
 
 ---
+
+## AI play: ask, test, explain
+
+In an AI conversation, try:
+
+> I'm new to MATLAB. My 3×3 image is a matrix of values from 0 to 255. Ask me one question at a time to help me predict what happens if I change a pixel. Then suggest one tiny MATLAB experiment; don't write my reflection for me.
+
+Then **test the suggestion in MATLAB Online**.
+
+**What did AI get right? What did you have to check?**
+
+---
+
+## Before you leave
+
+Can you show a partner that you can:
+
+1. Sign in to MATLAB Online?
+2. Open and run the Week 1 activity?
+3. Explain how one number changed your image?
+4. State a syllabus question or key expectation?
+
+**Next steps:** Check Canvas for the first Study Mode ticket and MATLAB Onramp assignment.
